@@ -1,0 +1,12 @@
+{
+  "name": "js-framework-benchmark-mol",
+  "version": "1.0.0",
+  "description": "$mol framework (full $mol_view reactive rendering)",
+  "js-framework-benchmark": {
+    "frameworkVersion": ""
+  },
+  "scripts": {
+    "build-prod": "cd ../../../../.. && npx mam bog/bench/mol && mkdir -p bog/js-framework-benchmark/frameworks/keyed/mol/dist && tail -n +2 bog/bench/mol/-/web.js > bog/js-framework-benchmark/frameworks/keyed/mol/dist/web.js"
+  },
+  "license": "MIT"
+}

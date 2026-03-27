@@ -1,0 +1,13 @@
+{
+  "name": "js-framework-benchmark-mol-wire",
+  "version": "1.0.0",
+  "description": "$mol wire (manual DOM baseline)",
+  "js-framework-benchmark": {
+    "frameworkVersion": "",
+    "issues": [772]
+  },
+  "scripts": {
+    "build-prod": "exit 0"
+  },
+  "license": "MIT"
+}
